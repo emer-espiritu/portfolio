@@ -1,0 +1,45 @@
+.sectionContainer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.containerSkill {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+}
+
+.detailContainer {
+  padding: 1.5rem;
+  border-radius: 2rem;
+  outline: 2px solid var(--transition);
+  text-align: center;
+}
+
+.subTitle {
+  font-weight: 600;
+  font-size: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.articleContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 2rem;
+  justify-items: center; /* centra cada skill */
+}
+
+.article {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.article .icon {
+  cursor: default;
+  font-size: 1.5rem;
+}

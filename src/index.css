@@ -1,0 +1,67 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --background: #020617;
+  --transition: rgba(172, 181, 199, 0.3);
+  --border: rgba(172, 181, 199, 0.1);
+  --primary: #0af;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: var(--background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  font-weight: 400;
+  text-decoration: none;
+  color: inherit;
+}
+
+h1 {
+  font-size: 3rem;
+  text-align: center;
+}
+
+section {
+  scroll-margin-top: 17vh; /* Ajusta según la altura del header */
+}
+
+.section {
+  position: relative;
+  padding-bottom: 3rem;
+}
+
+main {
+  padding-top: 64px;
+  transition: padding 0.2s ease;
+}
+
+@media (max-width: 768px) {
+  /* Cuando el menú está abierto */
+  .menu-open main {
+    padding-top: calc(64px + 240px); /* 240px = altura aproximada del menú */
+  }
+}

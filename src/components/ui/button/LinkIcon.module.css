@@ -1,0 +1,37 @@
+.link {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.iconCircle {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: black;
+  width: 2rem;
+  height: 2rem;
+  background: #ffffffde;
+  transition: background 0.2s ease-in-out, outline-color 0.2s ease-in-out;
+
+  &:focus,
+  &:hover {
+    background: var(--transition);
+    outline-color: var(--border);
+  }
+}
+
+.text {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .text {
+    display: none;
+  }
+}

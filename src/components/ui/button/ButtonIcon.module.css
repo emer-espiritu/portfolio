@@ -1,0 +1,25 @@
+.containerButton {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  outline: 1px solid transparent;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s ease-in-out, outline-color 0.2s ease-in-out;
+
+  &:hover,
+  &:active {
+    background: var(--transition);
+    outline-color: var(--border);
+  }
+}
+
+.icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+}
