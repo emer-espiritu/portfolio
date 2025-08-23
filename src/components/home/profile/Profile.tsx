@@ -13,7 +13,7 @@ import LinkIcon from "../../ui/button/LinkIcon";
 const Profile = () => {
   const handleDownload = () => {
     window.open(
-      "https://drive.google.com/file/d/1QZzCIfGpIR4uYY_PRM9efbfQ0zMuM8tR/view?usp=sharing"
+      "https://drive.google.com/file/d/1515AdYeKKrA3QTf9Kb1UgT6V7KiSaX1X/view?usp=sharing"
     );
   };
 

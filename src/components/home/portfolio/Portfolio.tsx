@@ -11,7 +11,7 @@ const Porfolio = () => {
           <div className={styles.detailContainer}>
             <div className={styles.articleContainer}>
               <img
-                src="/dashboard.jpg"
+                src="/dashboard.png"
                 alt="Project 1"
                 className={styles.projectImage}
               />
@@ -20,15 +20,17 @@ const Porfolio = () => {
             <div className={styles.containerButton}>
               <LinkIcon
                 icon={Github}
-                href="/"
+                href="https://github.com/emer-espiritu/dashboard"
                 label="Github"
                 rel="noopener noreferrer"
+                target="_blank"
               />
               <LinkIcon
                 icon={Rocket}
-                href="/"
+                href="https://dashboard-sepia-phi-68.vercel.app/"
                 label="Live Demo"
                 rel="noopener noreferrer"
+                target="_blank"
               />
             </div>
           </div>
